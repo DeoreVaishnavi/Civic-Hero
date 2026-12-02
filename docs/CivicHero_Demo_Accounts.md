@@ -3,7 +3,7 @@
 ## Dataset size
 
 - 300 demo complaints by default
-- 60 demo citizens by default
+- 50 demo citizens by default
 - One officer and one supervisor per existing department
 - One demo administrator
 - Real JPEG evidence photographs
